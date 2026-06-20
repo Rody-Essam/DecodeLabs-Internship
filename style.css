@@ -1,0 +1,69 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+}
+
+/* Users Section */
+.users {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* User List */
+#userList {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* User Box */
+#userList p {
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px;
+    }
+
+    nav h2 {
+        font-size: 18px;
+    }
+
+    #userList {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
